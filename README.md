@@ -96,3 +96,6 @@ Open your browser and visit http://localhost:5173/ to see the result! 🎉
 
 <div align="center"> Shailesh Khandate </div>
 
+
+## Dynamic CMS version
+See [SETUP.md](SETUP.md) for the Supabase setup, content migration, secure admin access, tests and Vercel preview deployment.

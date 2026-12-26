@@ -1,4 +1,8 @@
-import React from "react";
+import { lazy, Suspense } from "react";
+import { Routes, Route } from "react-router-dom";
+import { PortfolioProvider } from "@/data/PortfolioContext";
+import Certifications from "@/pages/Education/Certifications";
+const Admin = lazy(() => import("@/admin/Admin"));
 import "./assets/css/index.css";
 import Experience from "./pages/Experience/Experience";
 import Contact from "./pages/Contact/Contact";
@@ -10,7 +14,7 @@ import Education from "./pages/Education/Education";
 import Footer from "./pages/Footer/Footer";
 
 
-export default function App() {
+function PublicPortfolio() {
   return (
     <>
       <Header />
@@ -25,6 +29,7 @@ export default function App() {
       </div>
       <div id="education">
         <Education />
+        <Certifications />
       </div>
       <div id="projects">
         <Projects />
@@ -37,4 +42,11 @@ export default function App() {
       </div>
     </>
   );
+}
+
+export default function App() {
+  return <Routes>
+    <Route path="/admin/*" element={<Suspense fallback={<div className="min-h-screen bg-slate-950 text-white p-6">Loading admin…</div>}><Admin /></Suspense>} />
+    <Route path="*" element={<PortfolioProvider><PublicPortfolio /></PortfolioProvider>} />
+  </Routes>;
 }

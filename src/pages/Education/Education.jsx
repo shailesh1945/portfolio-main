@@ -1,3 +1,4 @@
+import { usePortfolio } from "@/data/PortfolioContext";
 import React, { useState } from "react";
 import EducationLoader from "@/components/ui/EducationLoader";
 import {
@@ -13,35 +14,7 @@ import { motion } from "framer-motion";
 const EducationSection = () => {
   const [hoveredIndex, setHoveredIndex] = useState(null);
 
-  const educationData = [
-    {
-      school: "Sipna College of Engineering & Technology, Amravati",
-      degree: "Bachelor of Engineering - BE in Computer Science & Engineering",
-      mascot: "📘",
-      year: "2021-2025",
-      achievements: ["CGPA: 7.5"],
-      description:
-        "Gained in-depth knowledge of computer science fundamentals including data structures, algorithms, software development, and systems design, with practical experience through projects, labs, and collaborative problem-solving.",
-    },
-    {
-      school: "Nanaji Joshi Hoshi Jr. College, Shahapur",
-      degree: "Higher Secondary Certificate (HSC)",
-      mascot: "📗",
-      year: "2019-2020",
-      achievements: ["Percentage: 70.31" ],
-      description:
-        "Built a solid foundation in physics, chemistry, mathematics, and biology, emphasizing problem-solving, analytical reasoning, and applied experimentation to prepare for engineering and scientific pursuits.",
-    },
-    {
-      school: "Nanaji Joshi Vidyalaya, Shahapur",
-      degree: "Secondary School Certificate (SSC)",
-      mascot: "📘",
-      year: "2019-2018",
-      achievements: ["Percentage: 83.20"],
-      description:
-        "Focused on core science subjects with emphasis on practical laboratory work and scientific research methodologies.",
-    },
-  ];
+  const { education: educationData } = usePortfolio();
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -98,7 +71,7 @@ const EducationSection = () => {
         >
           {educationData.map((edu, index) => (
             <motion.div
-              key={index}
+              key={edu.id}
               variants={cardVariants}
               className={`relative border rounded-xl p-8 transition-all duration-300 bg-gray-900/50 backdrop-blur-sm mx-auto w-full max-w-4xl ${
                 hoveredIndex === index

@@ -1,3 +1,4 @@
+import { usePortfolio } from "@/data/PortfolioContext";
 import React from "react";
 import { Code2, Activity, Cpu, Layers, Network, Binary } from "lucide-react";
 
@@ -6,7 +7,6 @@ const ExperienceCard = ({
   company,
   period,
   description,
-  icon: Icon,
 }) => (
   <div className="group relative overflow-hidden transform hover:-translate-y-2 transition-all duration-300">
     {/* Glass morphism effect */}
@@ -52,32 +52,7 @@ const ExperienceCard = ({
 );
 
 const ExperienceSection = () => {
-  const experiences = [
-    {
-      icon: Network,
-      title: "Android Developer Intern",
-      company: "PHN Technology Pvt. Ltd.",
-      period: "Apr 2023 - Jun 2023",
-      description:
-        " Developed and refined Android applications using Java, achieving a 25% reduction in development time by adhering to Agile methodologies and streamlining sprint cycles.",
-    },
-    {
-      icon: Layers,
-      title: "Android Development Lead",
-      company: "Google Developer Students Club",
-      period: "Aug 2023 - Aug 2024",
-      description:
-        "Directed a team of developers to design, develop, and deploy Android applications adhering to industry standards and user requirements.Conducted workshops and trained over 120 students in Android development using Kotlin, Java, Jetpack Compose, Android Studio, and Firebase.",
-    },
-    {
-      icon: Code2,
-      title: "Web Development Intern",
-      company: "Nullclass",
-      period: "Feb 2023 - Mar 2023",
-      description:
-        "Built and maintained responsive front-end interfaces using the React.js framework, improving page load speed by 30% and enhancing user engagement.",
-    },
-  ];
+  const { experiences } = usePortfolio();
 
   return (
     <>
@@ -120,8 +95,8 @@ const ExperienceSection = () => {
 
           {/* Experience grid with improved layout */}
           <div className="flex flex-col gap-10 max-w-4xl mx-auto">
-            {experiences.map((exp, index) => (
-              <ExperienceCard key={index} {...exp} />
+            {experiences.map((exp) => (
+              <ExperienceCard key={exp.id} {...exp} />
             ))}
           </div>
         </div>

@@ -1,7 +1,9 @@
+import { usePortfolio } from "@/data/PortfolioContext";
 import React, { useState } from "react";
 import { Send, Phone, MapPin, Mail } from "lucide-react";
 
 export default function Contact() {
+  const { profiles: [profile] } = usePortfolio();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -53,7 +55,7 @@ export default function Contact() {
 
     // Create a new FormData object to send to Web3Forms API
     const form = new FormData();
-    form.append("access_key", "b7cf710e-704a-49a8-b868-cea115a35553"); // Replace with your Web3Forms access key
+    form.append("access_key", import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || "b7cf710e-704a-49a8-b868-cea115a35553"); // Replace with your Web3Forms access key
     form.append("name", formData.name);
     form.append("email", formData.email);
     form.append("subject", formData.subject || "New Contact Form Submission");
@@ -112,7 +114,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Email</h3>
-                    <p className="text-gray-400">shaileshkhandate2002@gmail.com</p>
+                    <p className="text-gray-400">{profile.email}</p>
                   </div>
                 </div>
 
@@ -122,7 +124,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Location</h3>
-                    <p className="text-gray-400">Maharashtra, India</p>
+                    <p className="text-gray-400">{profile.location}</p>
                   </div>
                 </div>
               </div>

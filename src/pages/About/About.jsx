@@ -1,6 +1,8 @@
-import HeroImg from "@/assets/images/hero.jpg";
+import { usePortfolio } from "@/data/PortfolioContext";
+import { safeUrl } from "@/data/portfolio";
 
 export default function About() {
+  const { profiles: [profile] } = usePortfolio();
   return (
     <>
       <section id="about" className="py-16 md:py-32  text-white bg-[#04081A]">
@@ -14,20 +16,15 @@ export default function About() {
             <div className="relative mb-6 sm:mb-0 flex justify-center">
               <div className="w-[280px] md:w-[320px] lg:w-[360px] relative aspect-auto rounded-2xl overflow-hidden shadow-lg">
                 <img
-                  src={HeroImg}
+                  src={safeUrl(profile.photo, true)}
                   className="w-full h-full object-cover rounded-2xl"
-                  alt="Shailesh Khandate"
+                  alt={profile.name}
                 />
               </div>
             </div>
 
             <div className="relative space-y-6 text-xl leading-relaxed text-gray-300">
-              <p className="text-white">
-                Hello! I'm Shailesh Khandate, a passionate software developer driven by the goal of building innovative, user-friendly web and mobile applications. I specialize in crafting robust solutions using technologies like Java, Kotlin, Python, React.js, and Spring Boot.{" "}
-              </p>
-              <p className="text-white">
-                My mission is to make software development smarter, faster, and more accessible—whether that’s through streamlining Android app performance, building AI-driven tools. Recently, I’ve been diving deeper into data science to broaden my ability to solve real-world problems with intelligent, data-driven solutions.
-              </p>
+              {profile.bio.map((paragraph, i) => <p key={i} className="text-white">{paragraph}</p>)}
             </div>
           </div>
         </div>

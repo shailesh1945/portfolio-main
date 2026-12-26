@@ -1,47 +1,13 @@
+import { usePortfolio } from "@/data/PortfolioContext";
+import { safeUrl } from "@/data/portfolio";
 import { motion } from "framer-motion";
 import { useRef } from "react";
 import PropTypes from "prop-types";
 
-const projects = [
-  {
-    title: "Personal Path - Personalized Learning Pathway Website",
-    description:
-      "Personal Path is a personalized learning pathway generator built for engineering students. Whether you're unsure about your interests or already know the technology you want to learn, this tool helps you find the best way forward with structured and smartly curated learning paths.",
-    image: "/images/pr.png",
-    color: "#5196fd",
-    githubLink: "https://github.com/shailesh1945/Personal-Path",
-    liveLink: "",
-  },
-  {
-    title: "Vidyotan - College Tech Fest App",
-    description:
-      "Vidyotan is an Android app which serves as a platform for students and participants to stay updated with the events, workshops, competitions, and other activities happening during the college's tech fest.",
-    image: "/images/Vidyotanm.png",
-    color: "#8f89ff",
-    githubLink: "https://github.com/shailesh1945/Vidyotan2k24",
-    liveLink: "",
-  },
-  {
-    title: "NekoNote - Notes App",
-    description:
-      "NekoNote is an Android app for taking personal notes this is built using Kotlin with MVVM architecture and a sleek UI.",
-    image: "/images/notes.png",
-    color: "#fff",
-    githubLink: "https://github.com/shailesh1945",
-    liveLink: "",
-  },
-  // {
-  //   title: "CodeKori 🔥",
-  //   description:
-  //     "CodeKori is a powerful online code editor built with React and Tailwind CSS. Featuring real-time code execution, syntax highlighting, multi-language support, and a sleek UI. Start coding instantly! 💻✨",
-  //   link: "https://i.postimg.cc/cHQr4fpR/Annotation-2025-04-01-205350.png",
-  //   color: "#ed649e",
-  //   githubLink: "https://github.com/seraprogrammer/CodeKori",
-  //   liveLink: "",
-  // },
-];
+
 
 export default function Projects() {
+  const { projects } = usePortfolio();
   return (
     <section className="min-h-screen relative overflow-hidden py-40 bg-[#04081A]">
       {/* Background Grid */}
@@ -71,7 +37,7 @@ export default function Projects() {
         {/* Project Cards */}
         <div className="flex flex-col gap-16">
           {projects.map((project, i) => (
-            <Card key={i} i={i} {...project} />
+            <Card key={project.id} i={i} {...project} githubLink={safeUrl(project.github_url)} liveLink={safeUrl(project.live_url)} image={safeUrl(project.image, true)} />
           ))}
         </div>
       </div>
@@ -156,7 +122,7 @@ function Card({ i, title, description, image, color, githubLink, liveLink }) {
               <div className="w-full h-[1px] bg-gray-800 mb-6" />
               <div className="flex items-center gap-4">
                 {/* GitHub Link */}
-                <motion.a
+                {githubLink && <motion.a
                   href={githubLink}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -179,7 +145,7 @@ function Card({ i, title, description, image, color, githubLink, liveLink }) {
                   <span className="text-sm font-medium" style={{ color }}>
                     Code
                   </span>
-                </motion.a>
+                </motion.a>}
 
                 {/* Live Link */}
                 {liveLink && (
@@ -223,7 +189,7 @@ Card.propTypes = {
   i: PropTypes.number.isRequired,
   title: PropTypes.string.isRequired,
   description: PropTypes.string.isRequired,
-  link: PropTypes.string.isRequired,
+  image: PropTypes.string.isRequired,
   color: PropTypes.string.isRequired,
   githubLink: PropTypes.string.isRequired,
   liveLink: PropTypes.string,

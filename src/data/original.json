@@ -1,0 +1,577 @@
+{
+  "profiles": [
+    {
+      "id": "main",
+      "name": "Shailesh Khandate",
+      "headline": "Android Developer | Full-Stack Developer | Problem Solver",
+      "roles": [
+        "Full-Stack Developer & UI/UX Enthusiast",
+        "Android Developer",
+        "Learning DevOps",
+        "Linux & GitHub for DevOps Enthusiast"
+      ],
+      "tagline": "Crafting frameworks and coding the future 💻✨",
+      "bio": [
+        "Hello! I'm Shailesh Khandate, a passionate software developer driven by the goal of building innovative, user-friendly web and mobile applications. I specialize in crafting robust solutions using technologies like Java, Kotlin, Python, React.js, and Spring Boot.",
+        "My mission is to make software development smarter, faster, and more accessible—whether that’s through streamlining Android app performance, building AI-driven tools. Recently, I’ve been diving deeper into data science to broaden my ability to solve real-world problems with intelligent, data-driven solutions."
+      ],
+      "photo": "/images/profile.jpg",
+      "resume_url": "https://drive.google.com/file/d/17TM0HWM84rgCVwQlTZ2DAnJ5cFqD0KFq/view?usp=drive_link",
+      "email": "shaileshkhandate2002@gmail.com",
+      "location": "Maharashtra, India",
+      "footer_name": "S K",
+      "code_skills": [
+        "Java",
+        "Python",
+        "Kotlin",
+        "React",
+        "NextJS",
+        "Express",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "GraphQL",
+        "Git",
+        "Firebase"
+      ],
+      "cloud_slugs": [
+        "typescript",
+        "javascript",
+        "dart",
+        "java",
+        "react",
+        "flutter",
+        "android",
+        "html5",
+        "css3",
+        "nodedotjs",
+        "express",
+        "nextdotjs",
+        "prisma",
+        "amazonaws",
+        "postgresql",
+        "firebase",
+        "nginx",
+        "vercel",
+        "testinglibrary",
+        "jest",
+        "cypress",
+        "docker",
+        "git",
+        "jira",
+        "github",
+        "gitlab",
+        "visualstudiocode",
+        "androidstudio",
+        "sonarqube",
+        "figma"
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "experience-1",
+      "sort_order": 0,
+      "is_published": true,
+      "icon": "Network",
+      "title": "Android Developer Intern",
+      "company": "PHN Technology Pvt. Ltd.",
+      "period": "Apr 2023 - Jun 2023",
+      "description": " Developed and refined Android applications using Java, achieving a 25% reduction in development time by adhering to Agile methodologies and streamlining sprint cycles."
+    },
+    {
+      "id": "experience-2",
+      "sort_order": 1,
+      "is_published": true,
+      "icon": "Layers",
+      "title": "Android Development Lead",
+      "company": "Google Developer Students Club",
+      "period": "Aug 2023 - Aug 2024",
+      "description": "Directed a team of developers to design, develop, and deploy Android applications adhering to industry standards and user requirements.Conducted workshops and trained over 120 students in Android development using Kotlin, Java, Jetpack Compose, Android Studio, and Firebase."
+    },
+    {
+      "id": "experience-3",
+      "sort_order": 2,
+      "is_published": true,
+      "icon": "Code2",
+      "title": "Web Development Intern",
+      "company": "Nullclass",
+      "period": "Feb 2023 - Mar 2023",
+      "description": "Built and maintained responsive front-end interfaces using the React.js framework, improving page load speed by 30% and enhancing user engagement."
+    }
+  ],
+  "education": [
+    {
+      "id": "education-1",
+      "sort_order": 0,
+      "is_published": true,
+      "school": "Sipna College of Engineering & Technology, Amravati",
+      "degree": "Bachelor of Engineering - BE in Computer Science & Engineering",
+      "mascot": "📘",
+      "year": "2021-2025",
+      "achievements": [
+        "CGPA: 7.5"
+      ],
+      "description": "Gained in-depth knowledge of computer science fundamentals including data structures, algorithms, software development, and systems design, with practical experience through projects, labs, and collaborative problem-solving."
+    },
+    {
+      "id": "education-2",
+      "sort_order": 1,
+      "is_published": true,
+      "school": "Nanaji Joshi Hoshi Jr. College, Shahapur",
+      "degree": "Higher Secondary Certificate (HSC)",
+      "mascot": "📗",
+      "year": "2019-2020",
+      "achievements": [
+        "Percentage: 70.31"
+      ],
+      "description": "Built a solid foundation in physics, chemistry, mathematics, and biology, emphasizing problem-solving, analytical reasoning, and applied experimentation to prepare for engineering and scientific pursuits."
+    },
+    {
+      "id": "education-3",
+      "sort_order": 2,
+      "is_published": true,
+      "school": "Nanaji Joshi Vidyalaya, Shahapur",
+      "degree": "Secondary School Certificate (SSC)",
+      "mascot": "📘",
+      "year": "2019-2018",
+      "achievements": [
+        "Percentage: 83.20"
+      ],
+      "description": "Focused on core science subjects with emphasis on practical laboratory work and scientific research methodologies."
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "sort_order": 0,
+      "is_published": true,
+      "title": "Personal Path - Personalized Learning Pathway Website",
+      "description": "Personal Path is a personalized learning pathway generator built for engineering students. Whether you're unsure about your interests or already know the technology you want to learn, this tool helps you find the best way forward with structured and smartly curated learning paths.",
+      "image": "/images/pr.png",
+      "color": "#5196fd",
+      "github_url": "https://github.com/shailesh1945/Personal-Path",
+      "live_url": ""
+    },
+    {
+      "id": "project-2",
+      "sort_order": 1,
+      "is_published": true,
+      "title": "Vidyotan - College Tech Fest App",
+      "description": "Vidyotan is an Android app which serves as a platform for students and participants to stay updated with the events, workshops, competitions, and other activities happening during the college's tech fest.",
+      "image": "/images/Vidyotanm.png",
+      "color": "#8f89ff",
+      "github_url": "https://github.com/shailesh1945/Vidyotan2k24",
+      "live_url": ""
+    },
+    {
+      "id": "project-3",
+      "sort_order": 2,
+      "is_published": true,
+      "title": "NekoNote - Notes App",
+      "description": "NekoNote is an Android app for taking personal notes this is built using Kotlin with MVVM architecture and a sleek UI.",
+      "image": "/images/notes.png",
+      "color": "#fff",
+      "github_url": "https://github.com/shailesh1945",
+      "live_url": ""
+    }
+  ],
+  "skill_categories": [
+    {
+      "id": "category-1",
+      "sort_order": 0,
+      "is_published": true,
+      "icon": "Code2",
+      "title": "Frontend Development",
+      "color": "text-blue-400"
+    },
+    {
+      "id": "category-2",
+      "sort_order": 1,
+      "is_published": true,
+      "icon": "Database",
+      "title": "Backend Development",
+      "color": "text-green-400"
+    },
+    {
+      "id": "category-3",
+      "sort_order": 2,
+      "is_published": true,
+      "icon": "Layout",
+      "title": "UI/UX Design",
+      "color": "text-purple-400"
+    },
+    {
+      "id": "category-4",
+      "sort_order": 3,
+      "is_published": true,
+      "icon": "Cloud",
+      "title": "Cloud & DevOps",
+      "color": "text-orange-400"
+    },
+    {
+      "id": "category-5",
+      "sort_order": 4,
+      "is_published": true,
+      "icon": "Cpu",
+      "title": "Tools & Technologies",
+      "color": "text-pink-400"
+    },
+    {
+      "id": "category-6",
+      "sort_order": 5,
+      "is_published": true,
+      "icon": "Paintbrush",
+      "title": "Creative Skills",
+      "color": "text-yellow-400"
+    }
+  ],
+  "skills": [
+    {
+      "id": "category-1-skill-1",
+      "sort_order": 0,
+      "is_published": true,
+      "name": "React",
+      "icon": "FaReact",
+      "icon_color": "#61DAFB",
+      "category_id": "category-1"
+    },
+    {
+      "id": "category-1-skill-2",
+      "sort_order": 1,
+      "is_published": true,
+      "name": "Next.js",
+      "icon": "SiNextdotjs",
+      "icon_color": "#ffffff",
+      "category_id": "category-1"
+    },
+    {
+      "id": "category-1-skill-3",
+      "sort_order": 2,
+      "is_published": true,
+      "name": "TypeScript",
+      "icon": "SiTypescript",
+      "icon_color": "#3178C6",
+      "category_id": "category-1"
+    },
+    {
+      "id": "category-1-skill-4",
+      "sort_order": 3,
+      "is_published": true,
+      "name": "JavaScript",
+      "icon": "SiJavascript",
+      "icon_color": "#F7DF1E",
+      "category_id": "category-1"
+    },
+    {
+      "id": "category-1-skill-5",
+      "sort_order": 4,
+      "is_published": true,
+      "name": "Tailwind CSS",
+      "icon": "SiTailwindcss",
+      "icon_color": "#38B2AC",
+      "category_id": "category-1"
+    },
+    {
+      "id": "category-1-skill-6",
+      "sort_order": 5,
+      "is_published": true,
+      "name": "HTML5",
+      "icon": "BsFileEarmarkCode",
+      "icon_color": "#E34F26",
+      "category_id": "category-1"
+    },
+    {
+      "id": "category-1-skill-7",
+      "sort_order": 6,
+      "is_published": true,
+      "name": "CSS3",
+      "icon": "BsFileEarmarkCode",
+      "icon_color": "#1572B6",
+      "category_id": "category-1"
+    },
+    {
+      "id": "category-2-skill-1",
+      "sort_order": 0,
+      "is_published": true,
+      "name": "Java",
+      "icon": "FaJava",
+      "icon_color": "#5382a1",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-2",
+      "sort_order": 1,
+      "is_published": true,
+      "name": "Kotlin",
+      "icon": "SiKotlin",
+      "icon_color": "#7972e3",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-3",
+      "sort_order": 2,
+      "is_published": true,
+      "name": "Node.js",
+      "icon": "FaNodeJs",
+      "icon_color": "#339933",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-4",
+      "sort_order": 3,
+      "is_published": true,
+      "name": "C++",
+      "icon": "TbBrandCpp",
+      "icon_color": "#00599C",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-5",
+      "sort_order": 4,
+      "is_published": true,
+      "name": "Python",
+      "icon": "FaPython",
+      "icon_color": "#3776AB",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-6",
+      "sort_order": 5,
+      "is_published": true,
+      "name": "PostgreSQL",
+      "icon": "SiPostgresql",
+      "icon_color": "#336791",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-7",
+      "sort_order": 6,
+      "is_published": true,
+      "name": "MongoDB",
+      "icon": "SiMongodb",
+      "icon_color": "#47A248",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-8",
+      "sort_order": 7,
+      "is_published": true,
+      "name": "REST APIs",
+      "icon": "BsGrid1X2",
+      "icon_color": "#FF6C37",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-9",
+      "sort_order": 8,
+      "is_published": true,
+      "name": "GraphQL",
+      "icon": "SiGraphql",
+      "icon_color": "#E10098",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-10",
+      "sort_order": 9,
+      "is_published": true,
+      "name": "Django",
+      "icon": "SiDjango",
+      "icon_color": "#1a8159",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-2-skill-11",
+      "sort_order": 10,
+      "is_published": true,
+      "name": "Flask",
+      "icon": "SiFlask",
+      "icon_color": "#306998",
+      "category_id": "category-2"
+    },
+    {
+      "id": "category-3-skill-1",
+      "sort_order": 0,
+      "is_published": true,
+      "name": "Figma",
+      "icon": "FaFigma",
+      "icon_color": "#F24E1E",
+      "category_id": "category-3"
+    },
+    {
+      "id": "category-3-skill-2",
+      "sort_order": 1,
+      "is_published": true,
+      "name": "Responsive Design",
+      "icon": "Layout",
+      "icon_color": "#38B2AC",
+      "category_id": "category-3"
+    },
+    {
+      "id": "category-3-skill-3",
+      "sort_order": 2,
+      "is_published": true,
+      "name": "Canva",
+      "icon": "SiCanva",
+      "icon_color": "#07B9CE",
+      "category_id": "category-3"
+    },
+    {
+      "id": "category-3-skill-4",
+      "sort_order": 3,
+      "is_published": true,
+      "name": "Prototyping",
+      "icon": "MdAnimation",
+      "icon_color": "#F59E0B",
+      "category_id": "category-3"
+    },
+    {
+      "id": "category-4-skill-1",
+      "sort_order": 0,
+      "is_published": true,
+      "name": "AWS",
+      "icon": "FaAws",
+      "icon_color": "#FF9900",
+      "category_id": "category-4"
+    },
+    {
+      "id": "category-4-skill-2",
+      "sort_order": 1,
+      "is_published": true,
+      "name": "Docker",
+      "icon": "FaDocker",
+      "icon_color": "#2496ED",
+      "category_id": "category-4"
+    },
+    {
+      "id": "category-4-skill-3",
+      "sort_order": 2,
+      "is_published": true,
+      "name": "CI/CD",
+      "icon": "FcWorkflow",
+      "icon_color": "",
+      "category_id": "category-4"
+    },
+    {
+      "id": "category-4-skill-4",
+      "sort_order": 3,
+      "is_published": true,
+      "name": "Git",
+      "icon": "FaGitAlt",
+      "icon_color": "#F05032",
+      "category_id": "category-4"
+    },
+    {
+      "id": "category-5-skill-1",
+      "sort_order": 0,
+      "is_published": true,
+      "name": "VS Code",
+      "icon": "TbBrandVscode",
+      "icon_color": "#007ACC",
+      "category_id": "category-5"
+    },
+    {
+      "id": "category-5-skill-2",
+      "sort_order": 1,
+      "is_published": true,
+      "name": "Android Studio",
+      "icon": "SiAndroidstudio",
+      "icon_color": "#3DDC84",
+      "category_id": "category-5"
+    },
+    {
+      "id": "category-5-skill-3",
+      "sort_order": 2,
+      "is_published": true,
+      "name": "Redux",
+      "icon": "SiRedux",
+      "icon_color": "#764ABC",
+      "category_id": "category-5"
+    },
+    {
+      "id": "category-5-skill-4",
+      "sort_order": 3,
+      "is_published": true,
+      "name": "Firebase",
+      "icon": "SiFirebase",
+      "icon_color": "#FFCA28",
+      "category_id": "category-5"
+    },
+    {
+      "id": "category-5-skill-5",
+      "sort_order": 4,
+      "is_published": true,
+      "name": "Tableau",
+      "icon": "SiTableau",
+      "icon_color": "#FFCA28",
+      "category_id": "category-5"
+    },
+    {
+      "id": "category-6-skill-1",
+      "sort_order": 0,
+      "is_published": true,
+      "name": "UI Animation",
+      "icon": "MdAnimation",
+      "icon_color": "#FF4081",
+      "category_id": "category-6"
+    },
+    {
+      "id": "category-6-skill-2",
+      "sort_order": 1,
+      "is_published": true,
+      "name": "SVG Animation",
+      "icon": "MdAnimation",
+      "icon_color": "#00C853",
+      "category_id": "category-6"
+    },
+    {
+      "id": "category-6-skill-3",
+      "sort_order": 2,
+      "is_published": true,
+      "name": "Photography/Photo Editing",
+      "icon": "TbPhotoEdit",
+      "icon_color": "#7C4DFF",
+      "category_id": "category-6"
+    },
+    {
+      "id": "category-6-skill-4",
+      "sort_order": 3,
+      "is_published": true,
+      "name": "Motion Graphics",
+      "icon": "MdAnimation",
+      "icon_color": "#FF6D00",
+      "category_id": "category-6"
+    }
+  ],
+  "certifications": [],
+  "social_links": [
+    {
+      "id": "social-1",
+      "sort_order": 0,
+      "is_published": true,
+      "platform": "GitHub",
+      "url": "https://github.com/shailesh1945"
+    },
+    {
+      "id": "social-2",
+      "sort_order": 1,
+      "is_published": true,
+      "platform": "LinkedIn",
+      "url": "https://linkedin.com/in/shailesh-khandate/"
+    },
+    {
+      "id": "social-3",
+      "sort_order": 2,
+      "is_published": true,
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/sk_shailesh94"
+    },
+    {
+      "id": "social-4",
+      "sort_order": 3,
+      "is_published": true,
+      "platform": "Twitter",
+      "url": "https://x.com/Shailesh94_SK"
+    }
+  ]
+}

@@ -60,10 +60,12 @@ export default function IconCloud({
   const { theme } = useTheme();
 
   useEffect(() => {
+    let active = true;
+    setData(null);
     if (iconSlugs.length > 0) {
-      // Check if iconSlugs is not empty
-      fetchSimpleIcons({ slugs: iconSlugs }).then(setData);
+      fetchSimpleIcons({ slugs: iconSlugs }).then(result => { if (active) setData(result); }).catch(() => {});
     }
+    return () => { active = false; };
   }, [iconSlugs]);
 
   const renderedIcons = useMemo(() => {

@@ -1,45 +1,23 @@
+import { usePortfolio } from "@/data/PortfolioContext";
+import { safeUrl } from "@/data/portfolio";
 import React from "react";
-import { FaGithub, FaLinkedin, FaTwitter, FaInstagram } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaTwitter, FaInstagram, FaLink } from "react-icons/fa";
+
+const icons = { github: FaGithub, linkedin: FaLinkedin, instagram: FaInstagram, twitter: FaTwitter, x: FaTwitter };
 
 export default function Footer() {
+  const { profiles: [profile], social_links } = usePortfolio();
   return (
     <footer className="bg-gray-900 text-gray-300 py-6 text-center mt-0">
       <div className="flex justify-center gap-6 mb-3 text-xl">
-        <a
-          href="https://github.com/shailesh1945"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:text-white transition-colors"
-        >
-          <FaGithub />
-        </a>
-        <a
-          href="https://linkedin.com/in/shailesh-khandate/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:text-white transition-colors"
-        >
-          <FaLinkedin />
-        </a>
-        <a
-          href="https://www.instagram.com/sk_shailesh94"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:text-white transition-colors"
-        >
-          <FaInstagram />
-        </a>
-        <a
-          href="https://x.com/Shailesh94_SK"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:text-white transition-colors"
-        >
-          <FaTwitter />
-        </a>
+        {social_links.map(link => {
+          const Icon = icons[link.platform.toLowerCase()] || FaLink;
+          const url = safeUrl(link.url);
+          return url && <a key={link.id} href={url} aria-label={link.platform} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors"><Icon /></a>;
+        })}
       </div>
       <p className="text-sm text-gray-500">
-        &copy; {new Date().getFullYear()} S K. All rights reserved.
+        &copy; {new Date().getFullYear()} {profile.footer_name}. All rights reserved.
       </p>
     </footer>
   );
