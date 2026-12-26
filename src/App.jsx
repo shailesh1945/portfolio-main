@@ -16,7 +16,7 @@ import Footer from "./pages/Footer/Footer";
 
 function PublicPortfolio() {
   return (
-    <>
+    <div className="public-portfolio">
       <Header />
       <div id="hero">
         <Hero />
@@ -40,7 +40,7 @@ function PublicPortfolio() {
       <div id="footer">
         <Footer/>
       </div>
-    </>
+    </div>
   );
 }
 

@@ -218,3 +218,17 @@ pre[class*="language-"] {
   background-color: white;
   opacity: 0.8; /* Make it more visible */
 }
+
+/* Balanced desktop portfolio layout */
+@media screen and (min-width: 1280px) {
+  html:has(.public-portfolio) {
+    font-size: 90%;
+  }
+
+  .public-portfolio .container {
+    width: 100%;
+    max-width: min(94%, 96rem);
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
